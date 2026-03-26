@@ -1,16 +1,22 @@
-## Hi there 👋
+# Neil Kirk
 
-<!--
-**theneilkirk/theneilkirk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work at the intersection of software delivery and operations — over a decade across project management, product management, and scrum master roles, currently blending that with hands-on development work for a UK charity.
 
-Here are some ideas to get you started:
+Day-to-day I work with Microsoft Power Platform (Power Automate, Canvas Apps, Power BI) and build side projects in plain HTML/CSS/JS.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Projects
+
+### [Unchained](https://offthechain.uk)
+A map-based tool for finding independent local businesses. Built on OpenStreetMap and the Overpass API. No tracking, no cookies, no backend.
+
+---
+
+## Approach
+
+I use AI as a development partner — Claude, specifically. I bring the domain knowledge, the judgement calls, and the software delivery experience. The AI handles the heavy lifting on syntax and boilerplate. The result is code I understand, can maintain, and am accountable for.
+
+---
+
+*Based capitalist-occupied, UK.*
