@@ -1,6 +1,6 @@
 # Neil Kirk
 
-I work at the intersection of software delivery and operations — over a decade across project management, product management, and scrum master roles, currently blending that with hands-on development work for a UK charity.
+I work where operations and software meet — over a decade across project management, product management, and scrum master roles, currently blending that with hands-on development work for a UK charity.
 
 Day-to-day I work with Microsoft Power Platform (Power Automate, Canvas Apps, Power BI) and build side projects in plain HTML/CSS/JS.
 
@@ -15,7 +15,7 @@ A map-based tool for finding independent local businesses. Built on OpenStreetMa
 
 ## Approach
 
-I use AI as a development partner — Claude, specifically. I bring the domain knowledge, the judgement calls, and the software delivery experience. The AI handles the heavy lifting on syntax and boilerplate. The result is code I understand, can maintain, and am accountable for.
+I use AI as the developer I could never be — Claude, specifically. I bring the domain knowledge, the judgement calls, and the lived experience. The AI handles the heavy lifting on code writing. The result is code I understand, can maintain, and am accountable for.
 
 ---
 
